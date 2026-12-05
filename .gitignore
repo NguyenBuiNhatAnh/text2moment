@@ -1,0 +1,7 @@
+moment_detr/
+data/
+*.npz
+*.ckpt
+*.pt
+__pycache__/
+.venv/

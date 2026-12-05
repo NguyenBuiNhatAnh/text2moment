@@ -1,0 +1,4 @@
+split,n_query,n_video,q_per_vid,dur_mean,dur_min,dur_max,q_len_mean
+train,7218,7100,1.02,149.55,120,150,10.46
+val,1550,1519,1.02,149.62,120,150,10.49
+test,1542,1529,1.01,149.57,120,150,10.51
