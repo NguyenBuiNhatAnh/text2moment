@@ -1,0 +1,41 @@
+{
+  "annotation": {
+    "clip_mismatch": 0,
+    "clip_mismatch_with_odd_boundary": 0,
+    "sal_len_mismatch": 0,
+    "win_out_of_range": 0,
+    "win_start_ge_end": 0,
+    "clip_id_out_of_range": 0,
+    "dup_qid": 0,
+    "overlap_train_val": 0,
+    "overlap_train_test": 0,
+    "overlap_val_test": 0
+  },
+  "clip_mismatch_examples": [],
+  "video_feature": {
+    "missing": 0,
+    "nan_or_inf": 0,
+    "dim_not_512": 0,
+    "t_mismatch": 0,
+    "t_gt_75": 0,
+    "zero_vec": 0,
+    "n_videos_checked": 10148,
+    "norm_mean_min_max": [
+      8.15,
+      12.14
+    ]
+  },
+  "text_feature": {
+    "missing": 0,
+    "nan_or_inf": 0,
+    "bad_shape": 0
+  },
+  "split": {
+    "dev_vids": 759,
+    "test_vids": 760,
+    "overlap": 0,
+    "covers_val": true,
+    "dev_queries": 776,
+    "test_queries": 774
+  }
+}
