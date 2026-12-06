@@ -5,3 +5,4 @@ data/
 *.pt
 __pycache__/
 .venv/
+results/*_preds*.jsonl
