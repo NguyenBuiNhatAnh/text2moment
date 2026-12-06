@@ -1,0 +1,21 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "n_queries": 100,
+  "gallery": 1519,
+  "CLIP text encode": {
+    "median_ms": 12.75,
+    "p95_ms": 21.26
+  },
+  "retrieval top-k (1519 videos)": {
+    "median_ms": 1.79,
+    "p95_ms": 1.94
+  },
+  "zero-shot localization": {
+    "median_ms": 0.14,
+    "p95_ms": 0.22
+  },
+  "Moment-DETR forward": {
+    "median_ms": 8.13,
+    "p95_ms": 15.05
+  }
+}
