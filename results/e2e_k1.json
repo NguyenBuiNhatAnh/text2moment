@@ -1,0 +1,32 @@
+{
+  "meanP + zero-shot": {
+    "video_acc@1": 19.25,
+    "E2E-R1@0.5": 9.43,
+    "E2E-R1@0.7": 5.94
+  },
+  "meanP + Moment-DETR": {
+    "video_acc@1": 19.25,
+    "E2E-R1@0.5": 8.14,
+    "E2E-R1@0.7": 5.81
+  },
+  "topk5 + zero-shot": {
+    "video_acc@1": 31.14,
+    "E2E-R1@0.5": 20.8,
+    "E2E-R1@0.7": 13.95
+  },
+  "topk5 + Moment-DETR": {
+    "video_acc@1": 31.14,
+    "E2E-R1@0.5": 16.41,
+    "E2E-R1@0.7": 10.72
+  },
+  "oracle + zero-shot": {
+    "video_acc@1": 100.0,
+    "E2E-R1@0.5": 58.91,
+    "E2E-R1@0.7": 39.02
+  },
+  "oracle + Moment-DETR": {
+    "video_acc@1": 100.0,
+    "E2E-R1@0.5": 50.39,
+    "E2E-R1@0.7": 33.07
+  }
+}
