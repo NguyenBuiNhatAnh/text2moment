@@ -1,0 +1,22 @@
+{
+  "n_test": 774,
+  "outcome_%": {
+    "correct": 20.8,
+    "wrong_span": 10.34,
+    "wrong_video": 68.86
+  },
+  "wrong_video: GT video within top-5/top-10 (%)": [
+    39.4,
+    54.03
+  ],
+  "has_order": {
+    "n": 59,
+    "video_acc@1_%": 22.03,
+    "E2E_R1@0.5_%": 13.56
+  },
+  "no_order": {
+    "n": 715,
+    "video_acc@1_%": 31.89,
+    "E2E_R1@0.5_%": 21.4
+  }
+}
