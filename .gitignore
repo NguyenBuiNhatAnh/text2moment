@@ -6,3 +6,5 @@ data/
 __pycache__/
 .venv/
 results/*_preds*.jsonl
+
+results/val_test_gt.jsonl
