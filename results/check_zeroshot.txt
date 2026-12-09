@@ -1,0 +1,10 @@
+ΔR1@0.5 (zero-shot - Moment-DETR): +6.30, 95% CI [1.94, 10.47]
+ΔR1@0.7 (zero-shot - Moment-DETR): +4.84, 95% CI [0.26, 9.30]
+
+nhánh dự phòng: 0/1550 query
+độ dài trung vị (s): GT 22 | zero-shot 26 | Moment-DETR 28
+
+R1@0.5 theo độ dài đoạn đích (test):
+  short (<=10s)    n=  99 | zero-shot  41.4 | Moment-DETR  23.2
+  middle (10-30s)  n= 432 | zero-shot  70.1 | Moment-DETR  51.9
+  long (>30s)      n= 243 | zero-shot  46.1 | Moment-DETR  65.8
