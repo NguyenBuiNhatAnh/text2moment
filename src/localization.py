@@ -46,6 +46,15 @@ def _text_input(qid):
     return F.normalize(torch.from_numpy(t.astype(np.float32)), dim=-1, eps=1e-5)   # (L, 512)
 
 
+def postprocess(rows, clip_len=2, max_ts=150):
+    """Mirror of PostProcessorDETR(("clip_ts", "round_multiple")) used in moment_detr/inference.py."""
+    w = torch.tensor(rows)
+    s = torch.clamp(w[:, :2], min=0, max=max_ts)
+    s = torch.round(s / clip_len) * clip_len
+    out = torch.cat([s, w[:, 2:3]], dim=1).tolist()
+    return [e[:2] + [float(f"{e[2]:.4f}")] for e in out]
+
+
 @torch.no_grad()
 def predict(model, device, pairs, bsz=64, clip_len=2):
     """pairs: list[(vid, qid)]. Trả về list dict cùng thứ tự:
@@ -68,7 +77,8 @@ def predict(model, device, pairs, bsz=64, clip_len=2):
             sp = span_cxw_to_xx(spans[j]) * (T * clip_len)
             rows = torch.cat([sp, score[j][:, None]], dim=1).tolist()
             rows.sort(key=lambda r: r[2], reverse=True)
-            out.append(dict(windows=[[round(e, 4) for e in r] for r in rows],
+            rows = postprocess([[round(e, 4) for e in r] for r in rows], clip_len)
+            out.append(dict(windows=rows,
                             saliency=[round(e, 4) for e in sal[j, :T].tolist()]))
         print(f"\r{min(i + bsz, len(pairs))}/{len(pairs)}", end="", flush=True)
     print()
