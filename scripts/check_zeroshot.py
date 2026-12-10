@@ -45,9 +45,5 @@ ml = [top1_span(mdp[k])[1] - top1_span(mdp[k])[0] for k in idx]
 gl_all = np.array([np.mean([e - s for s, e in g]) for g in G])
 print(f"độ dài trung vị (s): GT {np.median(gl_all[idx]):.0f} | zero-shot {np.median(pl):.0f} | Moment-DETR {np.median(ml):.0f}")
 
-# 4. Theo độ dài đoạn đích (test): short <=10s, middle 10-30s, long >30s
-groups = {"short (<=10s)": gl_all <= 10, "middle (10-30s)": (gl_all > 10) & (gl_all <= 30), "long (>30s)": gl_all > 30}
-print("\nR1@0.5 theo độ dài đoạn đích (test):")
-for name, m in groups.items():
-    k = np.where(test & m)[0]
-    print(f"  {name:<16} n={len(k):>4} | zero-shot {100*(iz[k]>=0.5).mean():5.1f} | Moment-DETR {100*(im[k]>=0.5).mean():5.1f}")
+# Per-length breakdown: use eval.py output (zeroshot_test_metrics.json, oracle_test_metrics.json).
+# Do not regroup by mean GT window length here; groups would not match eval.py.
