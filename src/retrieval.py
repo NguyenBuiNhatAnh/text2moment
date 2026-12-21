@@ -31,7 +31,7 @@ def qc_scores(Q, X, M, mode="topk", k=5, tau=0.05, bsz=100):
     out = np.zeros((len(Q), len(Xt)), dtype=np.float32)
     for i in range(0, len(Q), bsz):
         q = torch.from_numpy(Q[i:i + bsz])
-        s = torch.einsum("qd,vtd->qvt", q, Xt).masked_fill(~Mt[None], -1e4)
+        s = torch.einsum("qd,vtd->qvt", q, Xt).masked_fill(~Mt[None], -1e4) # (Q, V, T)
         if mode == "max":
             o = s.max(-1).values
         elif mode == "topk":
