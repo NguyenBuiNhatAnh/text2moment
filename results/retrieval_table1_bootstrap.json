@@ -1,0 +1,325 @@
+{
+  "config": {
+    "n_bootstrap": 10000,
+    "bootstrap_seed": 0,
+    "bootstrap_unit": "video_cluster",
+    "paired": true,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "test_queries": 774,
+    "test_video_clusters": 760,
+    "metrics": [
+      "R@1",
+      "R@5",
+      "R@10",
+      "MedR"
+    ]
+  },
+  "table1": {
+    "MeanP": {
+      "R@1": {
+        "mean": 19.25,
+        "ci95": [
+          16.52,
+          22.05
+        ]
+      },
+      "R@5": {
+        "mean": 39.53,
+        "ci95": [
+          36.14,
+          43.01
+        ]
+      },
+      "R@10": {
+        "mean": 49.74,
+        "ci95": [
+          46.18,
+          53.23
+        ]
+      },
+      "MedR": {
+        "mean": 11.0,
+        "ci95": [
+          9.0,
+          15.0
+        ]
+      }
+    },
+    "Max": {
+      "R@1": {
+        "mean": 24.29,
+        "ci95": [
+          21.36,
+          27.26
+        ]
+      },
+      "R@5": {
+        "mean": 51.29,
+        "ci95": [
+          47.75,
+          54.78
+        ]
+      },
+      "R@10": {
+        "mean": 60.34,
+        "ci95": [
+          56.9,
+          63.81
+        ]
+      },
+      "MedR": {
+        "mean": 5.0,
+        "ci95": [
+          4.0,
+          6.0
+        ]
+      }
+    },
+    "TopK=5": {
+      "R@1": {
+        "mean": 31.14,
+        "ci95": [
+          27.89,
+          34.37
+        ]
+      },
+      "R@5": {
+        "mean": 58.27,
+        "ci95": [
+          54.71,
+          61.74
+        ]
+      },
+      "R@10": {
+        "mean": 68.35,
+        "ci95": [
+          64.99,
+          71.59
+        ]
+      },
+      "MedR": {
+        "mean": 3.0,
+        "ci95": [
+          3.0,
+          4.0
+        ]
+      }
+    },
+    "LSE=0.01": {
+      "R@1": {
+        "mean": 29.33,
+        "ci95": [
+          26.14,
+          32.51
+        ]
+      },
+      "R@5": {
+        "mean": 55.94,
+        "ci95": [
+          52.45,
+          59.43
+        ]
+      },
+      "R@10": {
+        "mean": 67.31,
+        "ci95": [
+          63.92,
+          70.49
+        ]
+      },
+      "MedR": {
+        "mean": 4.0,
+        "ci95": [
+          3.0,
+          5.0
+        ]
+      }
+    },
+    "Attention": {
+      "R@1": {
+        "mean": 19.77,
+        "ci95": [
+          17.1,
+          22.54
+        ]
+      },
+      "R@5": {
+        "mean": 45.48,
+        "ci95": [
+          42.03,
+          48.92
+        ]
+      },
+      "R@10": {
+        "mean": 57.92,
+        "ci95": [
+          54.49,
+          61.27
+        ]
+      },
+      "MedR": {
+        "mean": 7.0,
+        "ci95": [
+          6.0,
+          8.33
+        ]
+      }
+    },
+    "Diff Attention": {
+      "R@1": {
+        "mean": 20.28,
+        "ci95": [
+          17.61,
+          22.96
+        ]
+      },
+      "R@5": {
+        "mean": 45.26,
+        "ci95": [
+          41.9,
+          48.58
+        ]
+      },
+      "R@10": {
+        "mean": 56.93,
+        "ci95": [
+          53.62,
+          60.26
+        ]
+      },
+      "MedR": {
+        "mean": 7.0,
+        "ci95": [
+          6.0,
+          8.5
+        ]
+      }
+    }
+  },
+  "paired_R1_differences": {
+    "MeanP - Max": {
+      "delta_R@1": -5.04,
+      "ci95": [
+        -8.54,
+        -1.54
+      ],
+      "ci_excludes_zero": true
+    },
+    "MeanP - TopK=5": {
+      "delta_R@1": -11.89,
+      "ci95": [
+        -15.14,
+        -8.44
+      ],
+      "ci_excludes_zero": true
+    },
+    "MeanP - LSE=0.01": {
+      "delta_R@1": -10.08,
+      "ci95": [
+        -13.29,
+        -6.73
+      ],
+      "ci_excludes_zero": true
+    },
+    "MeanP - Attention": {
+      "delta_R@1": -0.52,
+      "ci95": [
+        -3.2,
+        2.16
+      ],
+      "ci_excludes_zero": false
+    },
+    "MeanP - Diff Attention": {
+      "delta_R@1": -1.03,
+      "ci95": [
+        -3.68,
+        1.59
+      ],
+      "ci_excludes_zero": false
+    },
+    "Max - TopK=5": {
+      "delta_R@1": -6.85,
+      "ci95": [
+        -9.44,
+        -4.28
+      ],
+      "ci_excludes_zero": true
+    },
+    "Max - LSE=0.01": {
+      "delta_R@1": -5.04,
+      "ci95": [
+        -7.31,
+        -2.85
+      ],
+      "ci_excludes_zero": true
+    },
+    "Max - Attention": {
+      "delta_R@1": 4.52,
+      "ci95": [
+        1.03,
+        7.97
+      ],
+      "ci_excludes_zero": true
+    },
+    "Max - Diff Attention": {
+      "delta_R@1": 4.01,
+      "ci95": [
+        0.47,
+        7.44
+      ],
+      "ci_excludes_zero": true
+    },
+    "TopK=5 - LSE=0.01": {
+      "delta_R@1": 1.81,
+      "ci95": [
+        0.13,
+        3.6
+      ],
+      "ci_excludes_zero": true
+    },
+    "TopK=5 - Attention": {
+      "delta_R@1": 11.37,
+      "ci95": [
+        8.03,
+        14.67
+      ],
+      "ci_excludes_zero": true
+    },
+    "TopK=5 - Diff Attention": {
+      "delta_R@1": 10.85,
+      "ci95": [
+        7.46,
+        14.24
+      ],
+      "ci_excludes_zero": true
+    },
+    "LSE=0.01 - Attention": {
+      "delta_R@1": 9.56,
+      "ci95": [
+        6.13,
+        12.96
+      ],
+      "ci_excludes_zero": true
+    },
+    "LSE=0.01 - Diff Attention": {
+      "delta_R@1": 9.04,
+      "ci95": [
+        5.55,
+        12.54
+      ],
+      "ci_excludes_zero": true
+    },
+    "Attention - Diff Attention": {
+      "delta_R@1": -0.52,
+      "ci95": [
+        -1.47,
+        0.43
+      ],
+      "ci_excludes_zero": false
+    }
+  }
+}

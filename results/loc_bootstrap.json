@@ -1,0 +1,48 @@
+{
+  "protocol": "paired_cluster_bootstrap_by_video",
+  "n_boot": 10000,
+  "seed": 0,
+  "n_test_queries": 774,
+  "n_test_videos": 760,
+  "zero_shot_config": {
+    "w": 3,
+    "lambda": 0.25
+  },
+  "point_estimates": {
+    "R1@0.5": {
+      "zero_shot": 58.91472868217055,
+      "moment_detr": 52.58397932816538,
+      "delta": 6.330749354005171
+    },
+    "R1@0.7": {
+      "zero_shot": 39.01808785529715,
+      "moment_detr": 34.23772609819121,
+      "delta": 4.780361757105943
+    }
+  },
+  "bootstrap": {
+    "0.5": {
+      "delta": 6.330749354005171,
+      "ci95_lower": 2.0618556701030855,
+      "ci95_upper": 10.69112572077581,
+      "n_boot": 10000
+    },
+    "0.7": {
+      "delta": 4.780361757105943,
+      "ci95_lower": 0.3891050583657574,
+      "ci95_upper": 9.173126614987082,
+      "n_boot": 10000
+    }
+  },
+  "fallback": {
+    "test": 0,
+    "test_total": 774,
+    "val": 0,
+    "val_total": 1550
+  },
+  "median_duration_seconds": {
+    "gt": 22.0,
+    "zero_shot": 26.0,
+    "moment_detr": 28.0
+  }
+}

@@ -1,6 +1,9 @@
 {
   "attn (ch\u1ec9 a1)": [
     {
+      "model": "attn (ch\u1ec9 a1)",
+      "seed": 0,
+      "best_epoch": 23,
       "dev": {
         "R@1": 22.94,
         "R@5": 46.39,
@@ -19,9 +22,15 @@
         "R@5": 62.14,
         "R@10": 70.28,
         "MedR": 3
-      }
+      },
+      "lambda": null,
+      "checkpoint": "results/checkpoints/retrieval_pool_attn_seed0.pt",
+      "predictions": "results/predictions/retrieval_pool_attn_seed0.npz"
     },
     {
+      "model": "attn (ch\u1ec9 a1)",
+      "seed": 1,
+      "best_epoch": 23,
       "dev": {
         "R@1": 22.94,
         "R@5": 46.52,
@@ -40,9 +49,15 @@
         "R@5": 62.14,
         "R@10": 70.16,
         "MedR": 3
-      }
+      },
+      "lambda": null,
+      "checkpoint": "results/checkpoints/retrieval_pool_attn_seed1.pt",
+      "predictions": "results/predictions/retrieval_pool_attn_seed1.npz"
     },
     {
+      "model": "attn (ch\u1ec9 a1)",
+      "seed": 2,
+      "best_epoch": 19,
       "dev": {
         "R@1": 23.2,
         "R@5": 46.26,
@@ -61,11 +76,17 @@
         "R@5": 62.02,
         "R@10": 70.93,
         "MedR": 3
-      }
+      },
+      "lambda": null,
+      "checkpoint": "results/checkpoints/retrieval_pool_attn_seed2.pt",
+      "predictions": "results/predictions/retrieval_pool_attn_seed2.npz"
     }
   ],
   "diff (a1 - lam*a2)": [
     {
+      "model": "diff (a1 - lam*a2)",
+      "seed": 0,
+      "best_epoch": 16,
       "dev": {
         "R@1": 22.81,
         "R@5": 45.1,
@@ -78,16 +99,21 @@
         "R@10": 55.68,
         "MedR": 7
       },
-      "lambda": 0.277,
       "fusion_beta": 0.7,
       "fusion_test": {
         "R@1": 32.3,
         "R@5": 62.02,
         "R@10": 70.41,
         "MedR": 3
-      }
+      },
+      "lambda": 0.2773541808128357,
+      "checkpoint": "results/checkpoints/retrieval_pool_diff_seed0.pt",
+      "predictions": "results/predictions/retrieval_pool_diff_seed0.npz"
     },
     {
+      "model": "diff (a1 - lam*a2)",
+      "seed": 1,
+      "best_epoch": 30,
       "dev": {
         "R@1": 22.55,
         "R@5": 46.52,
@@ -100,16 +126,21 @@
         "R@10": 58.01,
         "MedR": 7
       },
-      "lambda": 0.255,
       "fusion_beta": 0.7,
       "fusion_test": {
         "R@1": 33.33,
         "R@5": 61.24,
         "R@10": 71.58,
         "MedR": 3
-      }
+      },
+      "lambda": 0.2549189031124115,
+      "checkpoint": "results/checkpoints/retrieval_pool_diff_seed1.pt",
+      "predictions": "results/predictions/retrieval_pool_diff_seed1.npz"
     },
     {
+      "model": "diff (a1 - lam*a2)",
+      "seed": 2,
+      "best_epoch": 19,
       "dev": {
         "R@1": 23.07,
         "R@5": 45.36,
@@ -122,14 +153,16 @@
         "R@10": 57.11,
         "MedR": 7
       },
-      "lambda": 0.272,
       "fusion_beta": 0.7,
       "fusion_test": {
         "R@1": 33.07,
         "R@5": 61.89,
         "R@10": 70.8,
         "MedR": 3
-      }
+      },
+      "lambda": 0.27221500873565674,
+      "checkpoint": "results/checkpoints/retrieval_pool_diff_seed2.pt",
+      "predictions": "results/predictions/retrieval_pool_diff_seed2.npz"
     }
   ]
 }
