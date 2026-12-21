@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+minio
+python-dotenv
+numpy
+opencv-python
+Pillow
+torch
+torchvision
+ftfy
+regex
+tqdm

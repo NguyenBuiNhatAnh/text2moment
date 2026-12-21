@@ -1,0 +1,8 @@
+backend/.env
+minio-data/
+backend/temp/*
+!backend/temp/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
+.env
