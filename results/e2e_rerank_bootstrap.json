@@ -1,0 +1,444 @@
+{
+  "bootstrap": {
+    "method": "paired cluster bootstrap by ground-truth video",
+    "n_boot": 10000,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "n_test_queries": 774,
+    "n_test_videos": 760,
+    "metrics": [
+      "video_acc@1",
+      "E2E-R1@0.5",
+      "E2E-R1@0.7"
+    ],
+    "difference_direction": "first method minus second method",
+    "alpha_tuned_on": "DEV",
+    "alpha_retuned_on_test": false
+  },
+  "selected_configs": {
+    "zero-shot K=5": {
+      "alpha": 0.9,
+      "test": {
+        "E2E-R1@0.5": 20.8,
+        "E2E-R1@0.7": 14.08,
+        "video_acc@1": 31.14
+      },
+      "test_no_rerank(alpha=1)": {
+        "E2E-R1@0.5": 20.8,
+        "E2E-R1@0.7": 13.95,
+        "video_acc@1": 31.14
+      }
+    },
+    "zero-shot K=10": {
+      "alpha": 0.9,
+      "test": {
+        "E2E-R1@0.5": 20.8,
+        "E2E-R1@0.7": 14.21,
+        "video_acc@1": 31.4
+      },
+      "test_no_rerank(alpha=1)": {
+        "E2E-R1@0.5": 20.8,
+        "E2E-R1@0.7": 13.95,
+        "video_acc@1": 31.14
+      }
+    },
+    "Moment-DETR K=5": {
+      "alpha": 0.9,
+      "test": {
+        "E2E-R1@0.5": 18.09,
+        "E2E-R1@0.7": 12.02,
+        "video_acc@1": 31.4
+      },
+      "test_no_rerank(alpha=1)": {
+        "E2E-R1@0.5": 17.57,
+        "E2E-R1@0.7": 11.63,
+        "video_acc@1": 31.14
+      }
+    },
+    "Moment-DETR K=10": {
+      "alpha": 0.6,
+      "test": {
+        "E2E-R1@0.5": 18.22,
+        "E2E-R1@0.7": 12.4,
+        "video_acc@1": 28.94
+      },
+      "test_no_rerank(alpha=1)": {
+        "E2E-R1@0.5": 17.57,
+        "E2E-R1@0.7": 11.63,
+        "video_acc@1": 31.14
+      }
+    }
+  },
+  "test_metrics_with_ci95": {
+    "zero-shot K=5 rerank": {
+      "video_acc@1": {
+        "point": 31.14,
+        "ci95": [
+          27.86,
+          34.36
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 20.8,
+        "ci95": [
+          17.98,
+          23.66
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 14.08,
+        "ci95": [
+          11.64,
+          16.58
+        ]
+      }
+    },
+    "zero-shot K=5 no_rerank": {
+      "video_acc@1": {
+        "point": 31.14,
+        "ci95": [
+          27.89,
+          34.37
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 20.8,
+        "ci95": [
+          18.02,
+          23.67
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 13.95,
+        "ci95": [
+          11.53,
+          16.47
+        ]
+      }
+    },
+    "zero-shot K=10 rerank": {
+      "video_acc@1": {
+        "point": 31.4,
+        "ci95": [
+          28.11,
+          34.62
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 20.8,
+        "ci95": [
+          17.98,
+          23.67
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 14.21,
+        "ci95": [
+          11.75,
+          16.71
+        ]
+      }
+    },
+    "zero-shot K=10 no_rerank": {
+      "video_acc@1": {
+        "point": 31.14,
+        "ci95": [
+          27.89,
+          34.37
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 20.8,
+        "ci95": [
+          18.02,
+          23.67
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 13.95,
+        "ci95": [
+          11.53,
+          16.47
+        ]
+      }
+    },
+    "Moment-DETR K=5 rerank": {
+      "video_acc@1": {
+        "point": 31.4,
+        "ci95": [
+          28.15,
+          34.62
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 18.09,
+        "ci95": [
+          15.42,
+          20.82
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 12.02,
+        "ci95": [
+          9.79,
+          14.3
+        ]
+      }
+    },
+    "Moment-DETR K=5 no_rerank": {
+      "video_acc@1": {
+        "point": 31.14,
+        "ci95": [
+          27.89,
+          34.37
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 17.57,
+        "ci95": [
+          14.95,
+          20.26
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 11.63,
+        "ci95": [
+          9.43,
+          13.88
+        ]
+      }
+    },
+    "Moment-DETR K=10 rerank": {
+      "video_acc@1": {
+        "point": 28.94,
+        "ci95": [
+          25.77,
+          32.12
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 18.22,
+        "ci95": [
+          15.53,
+          20.96
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 12.4,
+        "ci95": [
+          10.12,
+          14.75
+        ]
+      }
+    },
+    "Moment-DETR K=10 no_rerank": {
+      "video_acc@1": {
+        "point": 31.14,
+        "ci95": [
+          27.89,
+          34.37
+        ]
+      },
+      "E2E-R1@0.5": {
+        "point": 17.57,
+        "ci95": [
+          14.95,
+          20.26
+        ]
+      },
+      "E2E-R1@0.7": {
+        "point": 11.63,
+        "ci95": [
+          9.43,
+          13.88
+        ]
+      }
+    }
+  },
+  "paired_comparisons": {
+    "zero-shot K=5 rerank minus no-rerank": {
+      "video_acc@1": {
+        "difference": 0.0,
+        "ci95": [
+          -0.9,
+          0.9
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 0.0,
+        "ci95": [
+          -0.77,
+          0.77
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": 0.13,
+        "ci95": [
+          -0.39,
+          0.77
+        ]
+      }
+    },
+    "zero-shot K=10 rerank minus no-rerank": {
+      "video_acc@1": {
+        "difference": 0.26,
+        "ci95": [
+          -0.52,
+          1.04
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 0.0,
+        "ci95": [
+          -0.65,
+          0.65
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": 0.26,
+        "ci95": [
+          -0.26,
+          0.78
+        ]
+      }
+    },
+    "Moment-DETR K=5 rerank minus no-rerank": {
+      "video_acc@1": {
+        "difference": 0.26,
+        "ci95": [
+          -0.78,
+          1.31
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 0.52,
+        "ci95": [
+          -0.13,
+          1.29
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": 0.39,
+        "ci95": [
+          -0.13,
+          1.03
+        ]
+      }
+    },
+    "Moment-DETR K=10 rerank minus no-rerank": {
+      "video_acc@1": {
+        "difference": -2.2,
+        "ci95": [
+          -4.47,
+          0.13
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 0.65,
+        "ci95": [
+          -1.03,
+          2.33
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": 0.78,
+        "ci95": [
+          -0.64,
+          2.19
+        ]
+      }
+    },
+    "zero-shot K=5 minus Moment-DETR K=5": {
+      "video_acc@1": {
+        "difference": -0.26,
+        "ci95": [
+          -1.31,
+          0.78
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 2.71,
+        "ci95": [
+          0.13,
+          5.28
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": 2.07,
+        "ci95": [
+          -0.51,
+          4.63
+        ]
+      }
+    },
+    "zero-shot K=10 minus Moment-DETR K=10": {
+      "video_acc@1": {
+        "difference": 2.45,
+        "ci95": [
+          0.26,
+          4.73
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 2.58,
+        "ci95": [
+          -0.26,
+          5.35
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": 1.81,
+        "ci95": [
+          -1.03,
+          4.53
+        ]
+      }
+    },
+    "zero-shot K=5 minus K=10": {
+      "video_acc@1": {
+        "difference": -0.26,
+        "ci95": [
+          -0.78,
+          0.26
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": 0.0,
+        "ci95": [
+          -0.39,
+          0.39
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": -0.13,
+        "ci95": [
+          -0.39,
+          0.0
+        ]
+      }
+    },
+    "Moment-DETR K=5 minus K=10": {
+      "video_acc@1": {
+        "difference": 2.45,
+        "ci95": [
+          0.39,
+          4.5
+        ]
+      },
+      "E2E-R1@0.5": {
+        "difference": -0.13,
+        "ci95": [
+          -1.57,
+          1.3
+        ]
+      },
+      "E2E-R1@0.7": {
+        "difference": -0.39,
+        "ci95": [
+          -1.68,
+          0.9
+        ]
+      }
+    }
+  }
+}
